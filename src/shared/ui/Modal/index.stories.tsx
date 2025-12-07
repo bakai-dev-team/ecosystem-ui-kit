@@ -58,7 +58,6 @@ export const Default: Story = {
   render: Template,
   args: {
     text: "Выберите цель использования транспортного средства.",
-    initialBreakpoint: 0.5,
   },
 };
 

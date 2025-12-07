@@ -1,16 +1,6 @@
 import "./styles.scss";
+import {IProps} from "./types"
 
-interface Item<T> {
-  label: string;
-  value: T;
-}
-
-interface IProps<T> {
-  text?: string;
-  data?: Item<T>[];
-  selectedValue?: T | null; 
-  onSelect?: (value: T) => void;
-}
 
 export const TermCard = <T,>(props: IProps<T>) => {
   const selectedValue = props.selectedValue ?? null;

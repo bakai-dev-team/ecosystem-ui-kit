@@ -1,10 +1,6 @@
 import "./styles.scss"
-
-interface IProps extends React.HTMLProps<HTMLTextAreaElement> {
-  canShowAmount?: boolean
-  maxLength?: number
-  onChangeValue?: (value: string) => void
-}
+import React from "react";
+import {IProps} from "./types"
 
 export const TextArea = ({ canShowAmount = true, maxLength = 200, ...rest }: IProps) => {
   const handleChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {

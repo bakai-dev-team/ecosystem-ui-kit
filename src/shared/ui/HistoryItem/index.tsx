@@ -1,26 +1,12 @@
 import  "./styles.scss"
-import {AnimatedStatusImg, TAnimatedStatusImgType} from "../../../widgets/AnimatedStatusImg";
+import {AnimatedStatusImg} from "../../../widgets/AnimatedStatusImg";
 import {MoneyHelper}  from "../../libs/utils/MoneyHelper"
 import {IonImg} from "@ionic/react";
 import {formatTime,formatDateLabel} from "../../libs/utils/time"
+import  {IProps,IData} from "./types"
 
-export  interface  IData {
-    id:string;
-    logo:string;
-    name:string;
-    text:string;
-    sum:number;
-    time:any;
-    status?: TAnimatedStatusImgType | undefined;
-    type?: "income" | "outcome";
-}
 
-interface IProps {
-    item: IData[];
-    onClick:(id:string) => void;
-}
-
-export  const HistoryItem: React.FC<IProps> = ({item,onClick}:IProps)  => {
+export  const HistoryItem = ({item,onClick}:IProps)  => {
     const groupedItems: { [key: string]: IData[] } = {};
     item.forEach((transaction) => {
         const label = formatDateLabel(transaction.time);

@@ -1,20 +1,10 @@
 import { IonModal } from "@ionic/react";
 import "./styles.scss";
-import {ReactNode} from "react";
 import { Icon } from "../../assets/icons/Icon";
+import  {TProps} from "./types"
 
 
-type TProps = {
-  isOpen: boolean;
-  onClose: () => void;
-  label?: string;
-  actionIcon?:any;
-  actionText?:string;
-  text?: string;
-  children: ReactNode;
-  onActionClick?: () => void;
-  className?:string;
-};
+
 
 export const Modal = ({
   isOpen,
@@ -26,7 +16,7 @@ export const Modal = ({
   actionText,
   onActionClick,
   className
-}: TProps) => {
+}:TProps) => {
   return (
     <IonModal
         isOpen={isOpen}

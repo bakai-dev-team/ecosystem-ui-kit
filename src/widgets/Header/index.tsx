@@ -2,17 +2,9 @@
 import "./styles.scss"
 import BakaiLogo from "../../shared/assets/svg-icons/bakai-logo.svg"
 import { Icon } from "../../shared/assets/icons/Icon";
+import  {IProps} from "./types"
 
-interface Props {
-    icon: any;
-    title?: string;
-    rightIcon: any;
-    bakai_logo?: boolean;
-    onBack?: () => void;
-    onClick?: () => void;
-}
-
-export const NavMenuItem = ({ icon, title, rightIcon,bakai_logo = false,onBack,onClick }: Props) => {
+export const NavMenuItem = ({ icon, title, rightIcon,bakai_logo = false,onBack,onClick }: IProps) => {
     return (
         <div className="navigation-list">
                 <div  onClick={onBack} className="navigation-list__icon">

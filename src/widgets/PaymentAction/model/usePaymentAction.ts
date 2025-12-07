@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next"
-import { TPaymentActionType } from "../index"
+import { TPaymentActionType } from "../types"
 import { ICON_TYPES } from "../../../shared/assets/icons/types"
 
 export const usePaymentAction = (type: TPaymentActionType) => {

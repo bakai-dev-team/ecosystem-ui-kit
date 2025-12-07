@@ -1,13 +1,7 @@
 import "./styles.scss";
 import { Icon } from "../../../shared/assets/icons/Icon";
 import { IonInput } from "@ionic/react";
-
-interface SelectProps {
-    label?: string;
-    value?: string;
-    onClick?: () => void;
-    disabled?: boolean;
-}
+import {SelectProps} from "./types";
 
 export const Select = ({
                            label,

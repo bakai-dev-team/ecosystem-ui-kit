@@ -1,24 +1,12 @@
-import React from "react";
 import "./styles.scss";
+import  {CheckboxCardProps} from "./types";
 
-type TItem = {
-  id?: string;
-  label?: string;
-  subtitle?: string;
-  checked?: boolean;
-};
 
-interface CheckboxCardProps {
-  item?: TItem[];
-  onChange?: (id:string,checked: boolean) => void;
-  className?: string;
-}
-
-export const CheckboxCard: React.FC<CheckboxCardProps> = ({
+export const CheckboxCard = ({
   item,
   onChange,
   className = "",   
-}) => {
+}: CheckboxCardProps) => {
   return (
     <div className={`checkbox-card ${className}`}>
       {item?.map((item, index) => (

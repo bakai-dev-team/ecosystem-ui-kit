@@ -1,10 +1,12 @@
 :root.dark {
     --bg: rgba(28, 30, 36, 1);
+    --body-bg:#171819;
     --text: #EAEAEA;
 }
 
 :root {
     --bg: rgba(255, 255, 255, 1);
+    --body-bg: #F5F6F9;
     --text: #07203A;
 }
 
@@ -20,6 +22,30 @@
     flex-direction: column;
     align-items: center;
 
+  position: relative;
+  overflow: hidden;
+
+
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: 58%;
+    transform: translateY(-55%);
+    width: 40px;
+    height: 40px;
+    background-color: var(--body-bg);
+    border-radius: 50%;
+  }
+
+  &::before {
+    left: -20px;
+  }
+
+  &::after {
+    right: -20px;
+  }
     &__header{
         display: flex;
         flex-direction: column;
@@ -44,19 +70,20 @@
     }
 
 
-
-&__dividers {
+  &__dividers {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 4px;
-}
-    &__divider {
-        width: 15px;
-        height: 2px;
-        background-color: rgba(229, 231, 235, 1);
-        border-radius: 4px;
-    }
+    width: 90%;
+  }
+
+  &__divider {
+    width: 15px;
+    height: 2px;
+    background-color: var(--body-bg);
+    border-radius: 4px;
+  }
 
     &__details{
          display: flex;

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import AmountLimit from "./index";
 import { IonApp, IonContent } from "@ionic/react";
+import { AmountLimit } from "./index.tsx";
 
 const meta: Meta<typeof AmountLimit> = {
     title: "UI/AmountLimit",

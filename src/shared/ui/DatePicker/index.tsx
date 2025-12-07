@@ -3,19 +3,11 @@ import { Icon } from "../../assets/icons/Icon";
 import { useDateRangePicker } from "./model/useDateRangePicker";
 import { Modal } from "../Modal";
 import { DateWheelPicker } from "../DateWheelPicker";
+import {DatePickerProps} from "./types";
 import { Button } from "../Button";
 
-interface DateRange {
-    startDate: Date | null;
-    endDate: Date | null;
-}
 
-export interface DatePickerProps {
-    onDateRangeChange: (range: DateRange) => void;
-    className?: string;
-}
-
-export const DatePicker: React.FC<DatePickerProps> = ({ onDateRangeChange, className = "" }) => {
+export const DatePicker = ({ onDateRangeChange, className = "" }: DatePickerProps) => {
     const {
         startDate,
         endDate,

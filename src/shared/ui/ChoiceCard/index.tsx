@@ -1,18 +1,8 @@
 import { Icon } from "../../assets/icons/Icon";
 import "./styles.scss";
 import { ICON_TYPES } from "../../assets/icons/types";
+import {OwnerSelectorProps}  from "./types"
 
-export interface Option {
-  value: string;
-  label: string;
-  icon?: any;
-}
-
-interface OwnerSelectorProps {
-  options?: Option[];
-  icon_color?: string;
-  onClick?: (value: string) => void;
-}
 
 export const ChoiceCard = ({
   options,

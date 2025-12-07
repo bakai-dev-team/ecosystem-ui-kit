@@ -1,28 +1,21 @@
-import React from "react"
 import {
     IonItem,
     IonLabel,
     IonInput,
 } from "@ionic/react"
-
-
+import  {IProps} from "./types"
 import "./styles.scss"
 import {SomSpan} from "../SomSpan";
 
-type IProps = {
-    label?: string;
-    amount: string | number;
-    onAmountChange: (value: string) => void;
-    error?: boolean;
-};
 
-export const AmountInput: React.FC<IProps> = (
+
+export const AmountInput = (
     {
         label,
         amount,
         onAmountChange,
         error,
-    },
+    }:IProps,
 ) => {
     return (
         <IonItem className={`wrapper ${error && "error"}`}>
