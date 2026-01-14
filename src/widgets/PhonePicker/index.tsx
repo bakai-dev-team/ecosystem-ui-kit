@@ -1,10 +1,7 @@
 import "./styles.scss"
 import { usePhonePicker } from "./usePhonePicker"
+import {IProps} from "./types"
 
-interface IProps {
-  label: string,
-  onChange:(value: string) => void,
-}
 
 export const PhonePicker = ({ label, onChange }: IProps) => {
   const {

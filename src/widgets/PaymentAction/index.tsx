@@ -1,13 +1,9 @@
 import { Icon } from "../../shared/assets/icons/Icon"
 import { usePaymentAction } from "./model/usePaymentAction"
 import "./styles.scss"
+import {IProps} from "./types"
 
-export type TPaymentActionType = "autopayment" | "templates" | "retry"
 
-interface IProps {
-  type: TPaymentActionType
-  onPaymentActionClick?: () => void
-}
 
 export const PaymentAction = ({ type, onPaymentActionClick }: IProps) => {
   const { getPaymentActionData } = usePaymentAction(type)

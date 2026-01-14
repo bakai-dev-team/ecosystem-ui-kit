@@ -2,33 +2,7 @@ import { IonInput } from "@ionic/react";
 import "./styles.scss";
 import { ICON_TYPES }  from "../../assets/icons/types";
 import { Icon }  from "../../assets/icons/Icon";
-export type ITextFieldTypes =
-  | "date"
-  | "email"
-  | "number"
-  | "password"
-  | "search"
-  | "tel"
-  | "text"
-  | "url"
-  | "time"
-  | "week"
-  | "month"
-  | "datetime-local";
-
-interface IProps {
-  preIcon?: any;
-  postIcon?: any;
-  placeholder?: string;
-  error?: string;
-  type?: ITextFieldTypes;
-  clearInput?: boolean;
-  value?: string;
-  onChange?: (value: string) => void;
-  onPostIconClick?: () => void;
-  label?:string;
-  labelPlacement?:"fixed" | "start" | "end" | "floating" | "stacked" | undefined;
-}
+import {IProps} from "./types"
 
 export const Input = ({
   preIcon,

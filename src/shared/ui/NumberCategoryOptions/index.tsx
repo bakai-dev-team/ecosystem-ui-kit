@@ -1,22 +1,10 @@
-import React from "react";
 import "./styles.scss";
 import  {Icon} from "../../assets/icons/Icon"
 import {ICON_TYPES} from "@/shared/assets/icons/types";
 import {MoneyHelper}  from "../../libs/utils/MoneyHelper"
+import  {IProps} from "./types"
 
-export interface IData {
-    title: string;
-    sum: number;
-    value: string;
-}
-
-export interface IProps {
-    data: IData[];
-    onClick?: (value: string) => void;
-    selected:string | null;
-}
-
-export const NumberCategoryOptions: React.FC<IProps> = ({ data = [], onClick, selected }) => {
+export const NumberCategoryOptions = ({ data = [], onClick, selected }:IProps) => {
     return (
         <div className="number-category">
             {data.map((item) => (

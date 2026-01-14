@@ -1,19 +1,12 @@
 import Lottie from "lottie-react";
 import { animations } from "../../shared/assets/animations";
 import "./styles.scss";
+import  {IProps} from "./types"
+
+
+
 const { success, in_progress, confirm_payment, error } = animations;
 
-export type TAnimatedStatusImgType =
-  | "success"
-  | "error"
-  | "in_progress"
-  | "confirm_payment";
-export type TAnimatedStatusSize = "sm" | "md" | "lg";
-interface IProps {
-  status: TAnimatedStatusImgType;
-  loop?: boolean;
-  size?: TAnimatedStatusSize;
-}
 
 const statusMap = {
   success,

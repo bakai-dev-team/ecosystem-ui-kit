@@ -40,16 +40,12 @@
     "@react-pdf-viewer/core": "^3.12.0",
     "@react-pdf-viewer/default-layout": "^3.12.0",
     "@storybook/addon-actions": "^9.0.8",
-    "country-flag-icons": "^1.5.21",
-    "derive-valtio": "^0.2.0",
-    "formik": "^2.4.6",
     "i18next": "^25.0.1",
     "ionicons": "^8.0.13",
     "lottie-react": "^2.4.1",
     "react-i18next": "^15.4.1",
     "react-pdf": "^9.2.1",
-    "react-toastify": "^9.1.1",
-    "yup": "^1.7.1"
+    "react-toastify": "^9.1.1"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "^4.1.2",

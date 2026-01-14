@@ -1,13 +1,10 @@
 import "./styles.scss"
 import {SomSpan} from "../SomSpan";
 import {MoneyHelper} from "../../libs/utils/MoneyHelper";
+import  {IProps} from "./types"
 
-type IProps = {
-    label?: string;
-    amount?:number;
-};
 
-export const AmountLimit = ({ label,amount }: IProps) => {
+export const AmountLimit = ({ label,amount }:IProps) => {
     return (
         <div className="account_limit">
            <div className="account_limit-label">{label}</div>

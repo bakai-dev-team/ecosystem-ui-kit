@@ -1,13 +1,8 @@
-import React from "react";
 import "./styles.scss";
 import {useDateWheelPicker} from "./model/useDateWheelPicker"
+import  {IProps} from "./types"
 
-interface Props {
-    value?: Date;
-    onChange: (date: Date) => void;
-}
-
-export const DateWheelPicker: React.FC<Props> = ({ value = new Date(), onChange }) => {
+export const DateWheelPicker = ({ value = new Date(), onChange }: IProps) => {
     const {
         days,
         months,

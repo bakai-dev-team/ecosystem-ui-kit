@@ -1,18 +1,6 @@
 import "./styles.scss"
 import {Icon} from "../../assets/icons/Icon"
-
-interface ItemProps {
-    label:string;
-    value:string;
-    checked:boolean;
-
-}
-export  interface  IProps {
-    item:ItemProps[];
-    onActionClick?:() => void;
-    className?:string;
-    onChange:(id: string, value: boolean ) => void;
-}
+import {IProps} from "./types"
 
 
 export  const Checkbox = ({item,onActionClick,onChange,className}:IProps) => {

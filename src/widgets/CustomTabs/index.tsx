@@ -1,14 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import "./styles.scss"
+import  {IProps} from './types'
 
-interface IProps {
-    data: {
-        value: string
-        label: string
-    }[]
-    value: string
-    onChange: (value: string) => void
-}
 
 export const CustomTabs = ({ data, value, onChange }: IProps) => {
     const [tab, setActiveTab] = useState<string>(value)

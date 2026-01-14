@@ -3,21 +3,8 @@ import { Icon } from "../../shared/assets/icons/Icon";
 import { ICON_TYPES } from "../../shared/assets/icons/types";
 import {MoneyHelper}  from "../../shared/libs/utils/MoneyHelper"
 import {SomSpan} from "../../shared/ui/SomSpan";
+import {IProps,IData} from "./types"
 
-export interface IData {
-    id: string;
-    name: string;
-    sum: number;
-    logo: any;
-}
-
-interface IProps {
-    data: IData[];
-    onClick: (value: string) => void;
-    selectable?: boolean;
-    checkedItems?: string[];
-    onCheckChange?: (id: string, checked: boolean) => void;
-}
 
 export const AccountCard = ({
                                 data,
@@ -25,7 +12,7 @@ export const AccountCard = ({
                                 selectable = false,
                                 checkedItems = [],
                                 onCheckChange,
-                            }: IProps) => {
+                            }:IProps) => {
 
     const toggleCheck = (id: string) => {
         const isChecked = checkedItems.includes(id);

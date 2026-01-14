@@ -63,3 +63,11 @@ export const Disabled: Story = {
     variant: "primary",
   },
 };
+
+export const Danger: Story = {
+  args: {
+    children: "Danger",
+    disabled: false,
+    variant: "danger",
+  },
+};

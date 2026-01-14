@@ -2,18 +2,8 @@ import { Icon } from "../../assets/icons/Icon";
 import "./styles.scss";
 import { IonImg } from "@ionic/react";
 import { useTranslation } from "react-i18next";
+import  {IProps} from "./types"
 
-export interface ItemProps {
-  icon: any;
-  title: string;
-  description: string;
-  image: string;
-}
-
-interface IProps {
-  goToProduct: () => void;
-  item: ItemProps[];
-}
 
 export const CardWithImage = ({ goToProduct, item }: IProps) => {
   const { t } = useTranslation();

@@ -1,78 +1,88 @@
 :root {
   /* COLORS */
   --btn-primary-background: #007AFF;
-  --btn-primary-background-activated: #007AFF;
+  --btn-primary-background-activated: #3171e0;
   --btn-primary-color: #ffffff;
 
-  --btn-secondary-background: #f4f5f8;
-  --btn-secondary-background-activated: #e0e0e0;
-  --btn-secondary-color: #000000;
+  --btn-secondary-background: rgba(0, 122, 255, 0.10);
+  --btn-secondary-background-activated: rgba(0, 122, 255, 0.10);
+  --btn-secondary-color: #007AFF;
 
   --btn-monochrome-background: #151616;
   --btn-monochrome-background-activated: #1f2020;
   --btn-monochrome-color: #ffffff;
 
-  --btn-solid-background: #007AFF1A;
-  --btn-solid-background-activated: #007AFF1A;
-  --btn-solid-color: #007AFF;
-  --btn-shadow-top:0px -4px 4px 0px rgba(255, 255, 255, 0.2);
-  --btn-shadow-bottom:0px 1px 4px 0px rgba(255, 255, 255, 0.25);
+  --btn-solid-background: transparent;
+  --btn-solid-background-activated: transparent;
+  --btn-solid-color: #005CAA;
+
+  --btn-danger-background:#EF4444;
+  --btn-danger-background-activated:#EF4444;
+  --btn-danger-color: #ffffff;
+
+
 
   /* SIZES */
   --btn-sm-padding: 6px;
-  --btn-sm-font-size: 14px;
+  --btn-sm-font-size: 12px;
 
   --btn-md-padding: 10px;
-  --btn-md-font-size: 16px;
+  --btn-md-font-size: 14px;
 
-  --btn-lg-padding: 12px;
-  --btn-lg-font-size: 18px;
+  --btn-lg-padding: 10px;
+  --btn-lg-font-size: 16px;
 }
 
 :root.dark {
   /* COLORS */
   --btn-primary-background: #007AFF;
-  --btn-primary-background-activated: #007AFF;
+  --btn-primary-background-activated: #004b8c;
   --btn-primary-color: #ffffff;
 
-  --btn-secondary-background: #2D465C;
-  --btn-secondary-background-activated: #24394b;
-  --btn-secondary-color: #ffffff;
+  --btn-secondary-background: rgba(0, 122, 255, 0.10);
+  --btn-secondary-background-activated: rgba(0, 122, 255, 0.10);
+  --btn-secondary-color: #007AFF;
 
   --btn-monochrome-background: #ffffff;
   --btn-monochrome-background-activated: #e0e0e0;
   --btn-monochrome-color: #151616;
 
-  --btn-solid-background: #262932;
-  --btn-solid-background-activated: #262932;
-  --btn-solid-color: #007AFF;
-  --btn-shadow-top:none;
-  --btn-shadow-bottom:none;
+  --btn-solid-background: transparent;
+  --btn-solid-background-activated: transparent;
+  --btn-solid-color: #2E8FE2;
+
+  --btn-danger-background:#EF4444;
+  --btn-danger-background-activated:#EF4444;
+  --btn-danger-color: #ffffff;
 }
 
 .btn {
   width: 100%;
   margin: 0;
   --border-radius: 14px;
-  line-height: 48px;
+  line-height: 22px;
   display: flex;
   justify-content: center;
+  text-transform: none;
   align-items: center;
   gap: 8px !important;
   padding: 0 !important;
   border: none !important;
-  font-weight: bold;
-  text-transform: capitalize !important;
-
-    --box-shadow: var(--btn-shadow-top) !important;
-  --box-shadow:var(--btn-shadow-bottom) !important;
+  --box-shadow: 0px 1px 4px 0px rgba(255, 255, 255, 0.25) inset, 0px -4px 4px 0px rgba(255, 255, 255, 0.20) inset;
 }
+
 .btn-primary {
   --background: var(--btn-primary-background);
   --background-activated: var(--btn-primary-background-activated);
   --color: var(--btn-primary-color);
   color: var(--btn-primary-color) !important;
+}
 
+.btn-ghost {
+  --background: none;
+  --background-activated: none;
+  --color: var(--btn-solid-color);
+  color: var(--btn-solid-color) !important;
 }
 
 .btn-secondary {
@@ -80,6 +90,7 @@
   --background-activated: var(--btn-secondary-background-activated);
   --color: var(--btn-secondary-color);
   color: var(--btn-secondary-color) !important;
+  --box-shadow: none !important;
 }
 
 .btn-monochrome {
@@ -94,8 +105,16 @@
   --background-activated: var(--btn-solid-background-activated);
   --color: var(--btn-solid-color);
   color: var(--btn-solid-color) !important;
-  font-weight: 590;
+  --box-shadow: none !important;
 }
+
+.btn-danger{
+  --background: var(--btn-danger-background);
+  --background-activated: var(--btn-danger-background-activated);
+  --color: var(--btn-danger-color);
+  color: var(--btn-danger-color) !important;
+}
+
 
 
 .btn-sm {

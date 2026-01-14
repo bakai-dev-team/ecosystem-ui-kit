@@ -1,14 +1,5 @@
 import "./styles.scss"
-
-interface IData{
-    label:string;
-    value:string;
-}
-
-
-interface IProps{
-    data:IData[];
-}
+import {IProps} from "./types"
 
 export const DocumentsCard = (props:IProps) => {
 

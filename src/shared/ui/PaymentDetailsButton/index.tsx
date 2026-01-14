@@ -1,13 +1,9 @@
 import { ICON_TYPES } from "../../assets/icons/types";
 import "./styles.scss";
 import { Icon } from "../../assets/icons/Icon";
+import {IProps} from "./types"
 
-interface IProps {
-  label: string;
-  onClick?:() => void;
-}
-
-export const PaymentDetailsButton = ({ label, onClick }: IProps) => {
+export const PaymentDetailsButton = ({ label, onClick }:IProps) => {
   return (
     <div className="payment-details-button" onClick={onClick}>
       <div className="payment-details-button__label">{label}</div>

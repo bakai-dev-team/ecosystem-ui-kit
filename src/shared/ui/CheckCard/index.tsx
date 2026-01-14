@@ -1,26 +1,43 @@
 import "./styles.scss";
-import { TAnimatedStatusImgType, AnimatedStatusImg } from "../../../widgets/AnimatedStatusImg";
+import { AnimatedStatusImg } from "../../../widgets/AnimatedStatusImg";
 import {MoneyHelper} from "../../libs/utils/MoneyHelper"
-interface IProps {
-  status: TAnimatedStatusImgType;
-  text: string;
-  amount: number;
-  type?: string;
-  number?: string;
-  date?: string;
-}
+import {IProps} from "./types"
+import { useEffect, useRef, useState } from "react";
+import { formatFullDateTime } from "../../libs/utils/time";
 
-export const CheckCard = (props: IProps) => {
+export const CheckCard= (props: IProps) => {
   const {
     status = "error",
     text = "Исполнен!",
     amount = 2465,
     type = "ОСАГО",
     number = "2835001982815540",
-    date = "11.03.25 15:12",
+    date = new Date(),
   } = props;
 
+  const dividersRef = useRef<HTMLDivElement | null>(null);
+  const [count, setCount] = useState(0);
 
+
+  useEffect(() => {
+    const el = dividersRef.current;
+    if (!el) return;
+
+    const update = () => {
+      requestAnimationFrame(() => {
+        const width = el.offsetWidth;
+        const itemWidth = 15 + 4;
+        setCount(Math.floor(width / itemWidth));
+      });
+    };
+
+    update();
+    window.addEventListener("resize", update);
+    return () => window.removeEventListener("resize", update);
+  }, []);
+
+
+console.log(count,'count>>')
   return (
     <div className="check-card">
       <div className="check-card__header">
@@ -28,16 +45,16 @@ export const CheckCard = (props: IProps) => {
         <div className="check-card__status">{text}</div>
         <div className="check-card__amount">{MoneyHelper.toHumanizedSum(amount ?? 0)} с</div>
       </div>
-      <div className="check-card__dividers">
-        {[...Array(18)].map((_, index) => (
+      <div ref={dividersRef} className="check-card__dividers">
+        {Array.from({ length: count }).map((_, index) => (
           <div key={index} className="check-card__divider"></div>
         ))}
       </div>
-      
+
       <div className="check-card__details">
         <div className="check-card__type">{type}</div>
         <div className="check-card__number">{number}</div>
-        <div className="check-card__date">{date}</div>
+        <div className="check-card__date">{formatFullDateTime(date)}</div>
       </div>
     </div>
   );

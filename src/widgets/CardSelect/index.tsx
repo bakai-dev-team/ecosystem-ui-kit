@@ -13,23 +13,8 @@ import { useTranslation } from "react-i18next";
 import { MoneyHelper } from "../../shared/libs/utils/MoneyHelper";
 import {getIcon} from "../../shared/libs/utils/getIcon"
 import { SomSpan } from "../../shared/ui/SomSpan";
+import  {IProps, IAccountCard} from "./types"
 
-export type IAccountCard = {
-  name: string;
-  imageName: string;
-  accountNo?: string;
-  currencyID?: number;
-  cardPan?: string;
-  balance?: number;
-};
-
-type IProps = {
-  accounts: IAccountCard[];
-  selectedId: string | null;
-  onSelect: (account: IAccountCard) => void;
-  hideBalance?: boolean;
-  isLoading?: boolean;
-};
 
 export const CardSelect = ({
   accounts,
